@@ -1,0 +1,5 @@
+import { PrismaClient } from '@prisma/client/edge'
+import { withAccelerate } from '@prisma/extension-accelerate'
+
+// eslint-disable-next-line no-unused-vars
+const prisma = new PrismaClient().$extends(withAccelerate())
